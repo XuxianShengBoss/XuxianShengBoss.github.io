@@ -1,1 +1,74 @@
-{"developer":"XU Games","games":[{"description":"Merge two kittens to evolve mighty hero cats, build your cat army and take down bosses. Idle rewards keep coming while you are away.","genre":"Casual / Idle RPG","id":"merge-cats","package":"com.mergecats.idlebossrpg","play_url":"https://play.google.com/store/apps/details?id=com.mergecats.idlebossrpg","status":"live","tagline":"Merge cute cats, evolve hero cats, defeat epic bosses!","tags":["merge","cats","idle","rpg","boss"],"title":"Merge Cats: Idle Boss RPG","weight":100},{"description":"Train your aim in offline 3D sniper missions, upgrade rifles and clear target ranges anytime, no internet needed.","genre":"Action / Shooter","id":"sniper-shooting","package":"com.snipermaster.targetshootingsniper.com","play_url":"https://play.google.com/store/apps/details?id=com.snipermaster.targetshootingsniper.com","status":"live","tagline":"Offline 3D sniper missions. One shot, one target.","tags":["sniper","shooter","offline","3d"],"title":"Sniper Shooting Games Offline","weight":80},{"description":"Match identical open tiles and clear the board at your own pace. Large readable tiles, gentle wooden visuals, fully offline.","genre":"Puzzle / Tile Match","id":"wood-mahjong","package":"com.yuanshiliu.woodmahjong","play_url":"https://play.google.com/store/apps/details?id=com.yuanshiliu.woodmahjong","status":"live","tagline":"Relaxing wooden mahjong. No timers, just calm matching.","tags":["mahjong","puzzle","relaxing","offline"],"title":"Wood Mahjong: Tile Match","weight":60}],"homepage":"https://xuxianshengboss.github.io/","recommendation":{"cache_hours":24,"exclude_current_package":true,"fallback":"bundle a copy of this file in the game; use it when the fetch fails","frequency_cap":"show at most once per session, on home screen or level-complete screen","max_items":3,"sort_by":"weight_desc"},"updated":"2026-12-26","version":1}
+{
+  "developer": "LIU Games",
+  "games": [
+    {
+      "description": "Merge two kittens to evolve mighty hero cats, build your cat army and take down bosses. Idle rewards keep coming while you are away.",
+      "genre": "Casual / Idle RPG",
+      "id": "merge-cats",
+      "package": "com.mergecats.idlebossrpg",
+      "play_url": "https://play.google.com/store/apps/details?id=com.mergecats.idlebossrpg",
+      "status": "live",
+      "tagline": "Merge cute cats, evolve hero cats, defeat epic bosses!",
+      "tags": [
+        "merge",
+        "cats",
+        "idle",
+        "rpg",
+        "boss"
+      ],
+      "title": "Merge Cats: Idle Boss RPG",
+      "weight": 100,
+      "icon_url": "https://play-lh.googleusercontent.com/Np3f9raMdE227wm9PLq8smzzjX8T2ORKGjXOr6gkgc61EXhoiLoC8U4HTcXp5uijpqViHex2V54OxcyG9K8Fb6yErR4CEPZaymXjeo31dTfGTm9yuw=w240-h240-rw",
+      "banner_url": "https://play-lh.googleusercontent.com/wpleKvvHbS5pntAhp8XjqR25VafM0CTLSYKirrz-yhCH8OmQA-uAIiBw70xX8zr0lF9nYC1zgenilgHOG0HvbEcvr1IVWIEsIqFEr8SsYThEUhxlng=w1024-h500-rw"
+    },
+    {
+      "description": "Train your aim in offline 3D sniper missions, upgrade rifles and clear target ranges anytime, no internet needed.",
+      "genre": "Action / Shooter",
+      "id": "sniper-shooting",
+      "package": "com.snipermaster.targetshootingsniper.com",
+      "play_url": "https://play.google.com/store/apps/details?id=com.snipermaster.targetshootingsniper.com",
+      "status": "live",
+      "tagline": "Offline 3D sniper missions. One shot, one target.",
+      "tags": [
+        "sniper",
+        "shooter",
+        "offline",
+        "3d"
+      ],
+      "title": "Sniper Shooting Games Offline",
+      "weight": 80,
+      "icon_url": "https://play-lh.googleusercontent.com/-Hjsl0CaTdW-X6cdw_Um3Vl2q4VgOi6ZOKGACqT_c0UOBe71Picgpg-qUY9PykwMLOsgCuMbliGRyX0oBjk527wQsAbAGMU3rOeAESMyN1Egy8GG=w240-h240-rw",
+      "banner_url": "https://play-lh.googleusercontent.com/LZzFCwY7HeVGtBAFcSUTjSLIvVhBzoVZ0vs5TB3RXFWA-zJ75khP_zsp_lyGnI0C6seWh0yXxKSv4pDqbzbVpLIywq_RTXri12vX57ZxxtjaoxTorhc=w1024-h500-rw"
+    },
+    {
+      "description": "Match identical open tiles and clear the board at your own pace. Large readable tiles, gentle wooden visuals, fully offline.",
+      "genre": "Puzzle / Tile Match",
+      "id": "wood-mahjong",
+      "package": "com.yuanshiliu.woodmahjong",
+      "play_url": "https://play.google.com/store/apps/details?id=com.yuanshiliu.woodmahjong",
+      "status": "live",
+      "tagline": "Relaxing wooden mahjong. No timers, just calm matching.",
+      "tags": [
+        "mahjong",
+        "puzzle",
+        "relaxing",
+        "offline"
+      ],
+      "title": "Wood Mahjong: Tile Match",
+      "weight": 60,
+      "icon_url": "https://play-lh.googleusercontent.com/JK4G2uoKRiD4C62hcfRHg9YbZlBKK-ca1pKOPgTh6cewl7a2wRK_LTkeZzfvdTmexn3Uvu0NT9I8GVq8SycygYwLYurlCXFdmqhR7B-NVr7jXMCkkA=w240-h240-rw",
+      "banner_url": "https://play-lh.googleusercontent.com/oKxJZFV98MS3JJaInA1499FLJaZRZ1I33BfqyyeD6_SnYOkMNgRNroCfCcpb76FiRwfoIIYsDX-S1fn-Cru1KS0=w1024-h500-rw"
+    }
+  ],
+  "homepage": "https://xuxianshengboss.github.io/",
+  "recommendation": {
+    "cache_hours": 24,
+    "exclude_current_package": true,
+    "fallback": "bundle a copy of this file in the game; use it when the fetch fails",
+    "frequency_cap": "show at most once per session, on home screen or level-complete screen",
+    "max_items": 3,
+    "sort_by": "weight_desc"
+  },
+  "updated": "2026-12-26",
+  "version": 2
+}

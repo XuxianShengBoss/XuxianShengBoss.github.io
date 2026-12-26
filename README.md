@@ -1,4 +1,4 @@
-# XU Games homepage
+# LIU Games homepage
 
 Developer homepage for our Google Play games, served by GitHub Pages at
 https://xuxianshengboss.github.io/
