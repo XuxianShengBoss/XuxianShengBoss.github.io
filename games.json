@@ -2,6 +2,27 @@
   "developer": "LIU Games",
   "games": [
     {
+      "description": "Sort messy rooms with cute cats in this relaxing tidy puzzle. 150 levels, 12 cozy rooms, 90 items and 40 collectible cats.",
+      "genre": "Puzzle / Sorting",
+      "id": "cat-tidy-sort",
+      "package": "com.liugames.cattidysort",
+      "play_url": "https://play.google.com/store/apps/details?id=com.liugames.cattidysort",
+      "status": "live",
+      "tagline": "Sort cozy rooms, collect 40 cute cats!",
+      "tags": [
+        "cats",
+        "sorting",
+        "tidy",
+        "puzzle",
+        "cozy"
+      ],
+      "title": "Cat Tidy Sort: Room Puzzle",
+      "weight": 110,
+      "icon_url": "https://xuxianshengboss.github.io/cat-tidy-sort/icon.svg",
+      "banner_url": "https://xuxianshengboss.github.io/cat-tidy-sort/banner.svg",
+      "page_url": "https://xuxianshengboss.github.io/cat-tidy-sort/"
+    },
+    {
       "description": "Merge two kittens to evolve mighty hero cats, build your cat army and take down bosses. Idle rewards keep coming while you are away.",
       "genre": "Casual / Idle RPG",
       "id": "merge-cats",
@@ -72,6 +93,6 @@
     "max_items": 3,
     "sort_by": "weight_desc"
   },
-  "updated": "2026-12-27",
-  "version": 3
+  "updated": "2026-12-30",
+  "version": 4
 }
